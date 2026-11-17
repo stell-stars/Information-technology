@@ -1,0 +1,13 @@
+body {
+    margin: 50px;
+    text-align: center;
+}
+
+#secretText {
+    display: none;
+    color: #0059ff;
+}
+
+#secretText.visible {
+    display: block;
+}
