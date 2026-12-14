@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<htm lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+        <title>Дашборд успеваемости</title>
+        <!-- Внешний способ подключения CSS -->
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <header>
+            <h1 id="title">Дашборд успеваемости</h1>
+            <h2 id="sudtitle">Студент, ваша статистика:</h2>
+            <hr>
+        </header>
+
+        <section class="grades-table">
+            <table>
+                <colgroup>
+                    <col class="disciplines">
+                    <col class="grades">
+                </colgroup>
+                <thead>
+                    <tr>
+                        <th>Предмет</th>
+                        <th>Оценка</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Введение в программирование</td>
+                        <td>5</td>
+                    </tr>
+                    <tr>
+                        <td>Информационные технологии</td>
+                        <td>зачёт</td>
+                    </tr>
+                    <tr>
+                        <td>ОРГ</td>
+                        <td>4-</td>
+                    </tr>
+                    <tr>
+                        <td>Философия</td>
+                        <td>зачёт</td>
+                    </tr>
+                    <tr>
+                        <td>История</td>
+                        <td>зачёт</td>
+                </tbody>
+                </tr>
+            </table>
+        </section class="average-grade">
+        <p>Ваша средняя отметка: <mark class="av-gr" style="background-color: rgb(255, 190, 190); color: brown; border-radius: 5px;">...вычисляем...</mark></p>
+        <footer>
+            <p>Задание 1: дашборд студента</p>
+        </footer>
+    </body>
+</html>
