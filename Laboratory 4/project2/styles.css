@@ -1,3 +1,44 @@
 body {
     font-family: system-ui, Ubuntu, 'Open Sans', 'Helvetica Neue', sans-serif, 'Times New Roman', Times, serif;
 }
+
+.card {
+    background-color: rgb(234, 245, 255);
+    border-radius: 10px;
+    margin: 0 20vw 0 20vw;
+    padding: 2vw;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+header {
+    text-align: center;
+}
+
+h1 {
+    font-size: 22px;
+    font-weight: normal;
+}
+
+h2 {
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.grades-table, .average-grade {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+thead {
+    background-color: rgb(173, 209, 255);
+}
+
+.average-grade {
+    background-color: rgb(255, 225, 225);
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+}
